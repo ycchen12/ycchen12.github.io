@@ -1,8 +1,8 @@
 # 陳又銓 Yu Chuan Chen — Personal website
 
-Static academic portfolio migrated from the updated Yu Chuan Chen website: personal photo, publications, projects, and contact details, with a cream and blue layout and bundled fonts.
+Static academic portfolio with a bilingual introduction, a circular portrait, blue accents, and bundled Red Hat Display fonts.
 
-Includes the **Gaze-to-Body** and **AudioAvatar** publications, plus **Sheep Invader** and **Indoor Weather** project descriptions and demos. The navigation links to Publications, Projects, and a CV hosted on Google Drive. The introduction also links to email, GitHub, and CV.
+The site includes education, the **AudioAvatar** and **Gaze-to-Body** publications, and demos of **Indoor Weather** and **Sheep Invader**. The introduction and footer link to email, GitHub, LeetCode, and a CV hosted on Google Drive.
 
 ## Deploy
 
