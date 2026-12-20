@@ -46,6 +46,65 @@ window.addEventListener('scroll', highlightSection, { passive: true });
 window.addEventListener('resize', highlightSection);
 window.addEventListener('pageshow', highlightSection);
 
+async function setupBibTeX(link) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'arrow-link bib-copy';
+  button.title = `Copy BibTeX for ${link.dataset.paper}`;
+  button.setAttribute('aria-live', 'polite');
+  button.textContent = 'BibTeX';
+  button.disabled = true;
+  link.replaceWith(button);
+
+  // Load before the click so the clipboard write stays inside the user gesture.
+  let citation;
+  try {
+    const response = await fetch(link.href);
+    if (!response.ok) throw new Error('Citation unavailable');
+    citation = await response.text();
+    if (!citation.trimStart().startsWith('@')) throw new Error('Invalid citation');
+  } catch {
+    button.replaceWith(link);
+    return;
+  }
+
+  let resetTimer;
+  let fallback;
+  button.disabled = false;
+  button.addEventListener('click', async () => {
+    clearTimeout(resetTimer);
+    button.textContent = 'BibTeX';
+    button.classList.remove('copied');
+    try {
+      await navigator.clipboard.writeText(citation);
+    } catch {
+      if (!fallback) {
+        fallback = document.createElement('label');
+        fallback.className = 'bib-manual';
+        fallback.textContent = 'Copy this BibTeX citation manually:';
+        const field = document.createElement('textarea');
+        field.readOnly = true;
+        field.value = citation;
+        fallback.append(field);
+      }
+      button.parentElement.after(fallback);
+      fallback.control.focus();
+      fallback.control.select();
+      return;
+    }
+
+    fallback?.remove();
+    button.textContent = 'Copied ✓';
+    button.classList.add('copied');
+    resetTimer = setTimeout(() => {
+      button.textContent = 'BibTeX';
+      button.classList.remove('copied');
+    }, 2000);
+  });
+}
+
+document.querySelectorAll('.pub-links a[data-paper]').forEach(setupBibTeX);
+
 function updateClock() {
   const now = new Date();
   document.querySelector('#year').textContent = now.getFullYear();

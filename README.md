@@ -16,9 +16,9 @@ Website: https://ycchen12.github.io/
 
 - `public/index.html`: content
 - `public/style.css`: layout, typography, responsive styles, and reduced-motion support
-- `public/app.js`: theme switcher, active navigation link, Taipei clock and footer year
+- `public/app.js`: theme switcher, active navigation link, BibTeX copying, Taipei clock and footer year
 - `public/audioavatar.webp` and `public/gaze-to-body.webp`: research figures
-- `public/audioavatar.bib` and `public/gaze-to-body.bib`: downloadable BibTeX citations
+- `public/audioavatar.bib` and `public/gaze-to-body.bib`: source citations for the copy buttons. If clipboard access is blocked, the page selects the citation for manual copying. The download links remain available without JavaScript.
 - `public/profile.jpg`: personal photo
 - `public/social-preview.jpg`: 1200 × 630 link preview with the portrait and bilingual name
 - `public/sheep-invader.jpg`: Sheep Invader video thumbnail
