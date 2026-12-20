@@ -1,5 +1,36 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>陳又銓 Yu Chuan Chen</title><meta name="description" content="Yu Chuan Chen — research, projects and contact."><meta name="theme-color" content="#fafbfc"><link rel="canonical" href="https://ycchen12.github.io/"><link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>陳又銓 Yu Chuan Chen</title>
+  <meta name="description" content="Yu Chuan Chen — research, projects and contact.">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="canonical" href="https://ycchen12.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ycchen12.github.io/">
+  <meta property="og:title" content="Yu Chuan Chen | 陳又銓">
+  <meta property="og:description" content="I study how avatar gaze and movement help people communicate in virtual and mixed reality. Explore my HCI publications and projects.">
+  <meta property="og:image" content="https://ycchen12.github.io/social-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Yu Chuan Chen (陳又銓) with his portrait and research interests in human-computer interaction and virtual reality.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="icon.svg">
+  <script>
+    // Apply an explicit choice before first paint, with light as the default.
+    try {
+      if (localStorage.getItem('theme') === 'dark') {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    } catch {
+      // Storage may be blocked in private browsing.
+    }
+  </script>
+  <link rel="stylesheet" href="style.css?v=056228c7">
+  <script src="app.js?v=38104830" defer></script>
+</head>
 <body>
   <a class="skip" href="#top">Skip to content</a>
   <header class="site-header">
@@ -11,6 +42,15 @@
         <a href="#projects">Projects</a>
         <a href="https://drive.google.com/file/d/1ZBSnqy6CdmvJhJH2soILOCm1kEFNyx52/view?usp=drive_link" target="_blank" rel="noopener noreferrer">CV <span class="arrow-glyph" aria-hidden="true">↗</span></a>
       </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" hidden>
+        <svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20.8 14a9 9 0 0 1-10.8-10.8A9 9 0 1 0 20.8 14Z"/>
+        </svg>
+        <svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/>
+        </svg>
+      </button>
     </div>
   </header>
 
@@ -26,7 +66,7 @@
       <img class="hero-photo" src="profile.jpg" alt="陳又銓 Yu Chuan Chen" width="199" height="199">
       <div class="hero-text">
         <p>You can call me <strong>Leo</strong>. I hold a master's degree in Computer Science and Engineering from National Yang Ming Chiao Tung University (NYCU) and a bachelor's degree in Physics from National Tsing Hua University (NTHU).</p>
-        <p>My research explores human-computer interaction in virtual and mixed reality, with a focus on how avatar gaze and movement can make hybrid VR communication more expressive. Drawing on my physics background, I enjoy building interactive prototypes and turning abstract ideas into tangible experiences.</p>
+        <p>My research explores human-computer interaction (HCI) in virtual and mixed reality, with a focus on how avatar gaze and movement can make hybrid VR communication more expressive. Drawing on my physics background, I enjoy building interactive prototypes and turning abstract ideas into tangible experiences.</p>
         <nav class="hero-links" aria-label="Contact and profiles">
           <a class="arrow-link" href="mailto:yuchuancs@gmail.com">Email <span class="arrow-glyph" aria-hidden="true">↗</span></a>
           <a class="arrow-link" href="https://github.com/ycchen12" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow-glyph" aria-hidden="true">↗</span></a>
@@ -37,8 +77,59 @@
     </section>
 
 <section class="section" id="education"><div class="container"><h2>Education<span class="dot">.</span></h2><ul class="education-list"><li class="education-item"><div><h3 class="education-school">National Yang Ming Chiao Tung University (NYCU)</h3><p class="education-degree">Institute of Computer Science and Engineering · Master's degree</p></div><p class="education-period"><time datetime="2023">2023</time>–<time datetime="2026">2026</time></p></li><li class="education-item"><div><h3 class="education-school">National Tsing Hua University (NTHU)</h3><p class="education-degree">Bachelor of Science in Physics</p></div><p class="education-period"><time datetime="2015">2015</time>–<time datetime="2019">2019</time></p></li></ul></div></section>
-<section class="section" id="publications"><div class="container"><h2>Publications<span class="dot">.</span></h2><ol class="pub-list"><li class="pub" id="audioavatar"><div class="pub-figure"><div class="pub-venue">ACM MobileHCI 2026</div></div><div class="pub-body"><h3 class="pub-title"><a href="https://programs.sigchi.org/mobilehci/2026/program/content/263568" target="_blank" rel="noopener noreferrer">AudioAvatar: Synthesizing Gaze through Inferring Conversational Context for Audio-Only Users in Avatar-Mediated Hybrid VR Communication</a></h3><p class="pub-authors">Meng Ting Shih<sup>*</sup>, <span class="me">Yu Chuan Chen<sup>*</sup></span>, Hao-Yuan Cheng, An Hsu, Rong-Hao Liang, Liwei Chan<br><span class="equal-contribution">* Equal contribution (co-first authors).</span></p><p class="pub-summary">How can audio-only participants show who they are attending to in a VR conversation? AudioAvatar turns conversational audio into avatar gaze, combining speaker-following behavior with language-model-based contextual corrections. A 24-person study found improved social presence compared with static avatars.</p><div class="pub-links"><a class="arrow-link" href="https://programs.sigchi.org/mobilehci/2026/program/content/263568" target="_blank" rel="noopener noreferrer">Program <span class="arrow-glyph" aria-hidden="true">↗</span></a></div></div></li>
-<li class="pub"><div class="pub-figure"><div class="pub-venue">ACM PACMHCI 2026</div></div><div class="pub-body"><h3 class="pub-title"><a href="https://dl.acm.org/doi/10.1145/3816939" target="_blank" rel="noopener noreferrer">Gaze-to-Body: Addressing Expressive Gaps of Desktop Users in Hybrid VR Meetings through Gaze-Driven Head-Controlled Avatars</a></h3><p class="pub-authors">Ching Huang<sup>*</sup>, Meng Ting Shih<sup>*</sup>, <span class="me">Yuchuan Chen</span>, Rong-Hao Liang, Liwei Chan</p><div class="pub-links"><a class="arrow-link" href="https://dl.acm.org/doi/10.1145/3816939" target="_blank" rel="noopener noreferrer">DOI <span class="arrow-glyph" aria-hidden="true">↗</span></a></div></div></li></ol></div></section>
+    <section class="section" id="publications">
+      <div class="container">
+        <h2>Publications<span class="dot">.</span></h2>
+        <ol class="pub-list">
+          <li class="pub" id="audioavatar">
+            <div class="pub-meta">
+              <span class="pub-venue">ACM MobileHCI 2026</span>
+            </div>
+            <h3 class="pub-title"><a href="https://doi.org/10.1145/3821699" target="_blank" rel="noopener noreferrer">AudioAvatar: Synthesizing Gaze through Inferring Conversational Context for Audio-Only Users in Avatar-Mediated Hybrid VR Communication</a></h3>
+            <p class="pub-authors">Meng Ting Shih<sup>*</sup>, <span class="me">Yu Chuan Chen<sup>*</sup></span>, Hao-Yuan Cheng, An Hsu, Rong-Hao Liang, Liwei Chan<br><span class="equal-contribution">* Equal contribution (co-first authors).</span></p>
+            <div class="pub-detail">
+              <a class="pub-image teaser" href="audioavatar.webp" target="_blank" rel="noopener noreferrer" aria-label="Enlarge AudioAvatar figure in a new tab">
+                <img src="audioavatar.webp" width="1800" height="450" alt="An audio-only participant’s avatar turns from B to C as the speaker finishes saying “I agree with User C.”" loading="lazy">
+              </a>
+              <div>
+                <p class="pub-summary">How can audio-only participants show who they are attending to in a VR conversation? AudioAvatar turns conversational audio into avatar gaze, combining speaker-following behavior with language-model-based contextual corrections. A 24-person study found improved social presence compared with static avatars.</p>
+                <div class="pub-links">
+                  <a class="arrow-link" href="https://doi.org/10.1145/3821699" target="_blank" rel="noopener noreferrer">Paper <span class="arrow-glyph" aria-hidden="true">↗</span></a>
+                  <a class="arrow-link" href="https://programs.sigchi.org/mobilehci/2026/program/content/263568" target="_blank" rel="noopener noreferrer">Program <span class="arrow-glyph" aria-hidden="true">↗</span></a>
+                  <a class="arrow-link" href="audioavatar.bib" download>BibTeX <span class="arrow-glyph" aria-hidden="true">↓</span></a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="pub" id="gaze-to-body">
+            <div class="pub-meta">
+              <span class="pub-venue">ACM PACMHCI 2026 · CSCW 2026</span>
+              <a class="pub-award" href="https://cscw.acm.org/2026/awards.html" target="_blank" rel="noopener noreferrer">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 3h12v5a6 6 0 0 1-12 0V3ZM6 5H2v1a5 5 0 0 0 5 5m11-6h4v1a5 5 0 0 1-5 5m-5 3v4m-4 3h8m-6-3h4"/>
+                </svg>
+                Honorable Mention
+              </a>
+            </div>
+            <h3 class="pub-title"><a href="https://doi.org/10.1145/3816939" target="_blank" rel="noopener noreferrer">Gaze-to-Body: Addressing Expressive Gaps of Desktop Users in Hybrid VR Meetings through Gaze-Driven Head-Controlled Avatars</a></h3>
+            <p class="pub-authors">Ching Huang<sup>*</sup>, Meng Ting Shih<sup>*</sup>, <span class="me">Yuchuan Chen</span>, Rong-Hao Liang, Liwei Chan</p>
+            <div class="pub-detail">
+              <a class="pub-image teaser" href="gaze-to-body.webp" target="_blank" rel="noopener noreferrer" aria-label="Enlarge Gaze-to-Body figure in a new tab">
+                <img src="gaze-to-body.webp" width="1800" height="482" alt="A desktop user looks from one person to another on screen. In VR, the user’s avatar turns to face the same person." loading="lazy">
+              </a>
+              <div>
+                <p class="pub-summary">When a desktop user looks at someone on screen, Gaze-to-Body turns their avatar’s head toward that person in VR. In our study, switching from head control to gaze control increased direct and mutual gaze between desktop and VR participants, especially in gallery view.</p>
+                <div class="pub-links">
+                  <a class="arrow-link" href="https://doi.org/10.1145/3816939" target="_blank" rel="noopener noreferrer">Paper <span class="arrow-glyph" aria-hidden="true">↗</span></a>
+                  <a class="arrow-link" href="https://programs.sigchi.org/cscw/2026/program/content/267818" target="_blank" rel="noopener noreferrer">Program <span class="arrow-glyph" aria-hidden="true">↗</span></a>
+                  <a class="arrow-link" href="gaze-to-body.bib" download>BibTeX <span class="arrow-glyph" aria-hidden="true">↓</span></a>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
 <section class="section" id="projects"><div class="container"><h2>Projects<span class="dot">.</span></h2><ul class="pub-list"><li class="pub" id="indoor-weather"><div class="pub-figure"><div class="pub-venue">Mixed Reality</div><a class="pub-image" href="https://drive.google.com/file/d/1rUFiH1bCZ493SLpeXeAXQQseo0zF83Vh/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Watch Indoor Weather demo"><img src="indoor-weather.png" alt="Indoor Weather project title with sun, clouds and raindrops" width="596" height="335" loading="lazy"></a></div><div class="pub-body"><h3 class="pub-title"><a href="https://drive.google.com/file/d/1rUFiH1bCZ493SLpeXeAXQQseo0zF83Vh/view?usp=sharing" target="_blank" rel="noopener noreferrer">Indoor Weather</a></h3><p class="pub-authors">A Mixed Reality Weather Forecast System · Group 3</p><p class="project-description">What if a windowless room could still offer a view of the weather? Indoor Weather brings a movable virtual window into mixed reality. Pinch gestures reposition the window, open it and operate the curtains, while gesture-based time controls let users explore forecast changes through weather transitions and indoor rain effects.</p><div class="pub-links"><a class="arrow-link" href="https://drive.google.com/file/d/1rUFiH1bCZ493SLpeXeAXQQseo0zF83Vh/view?usp=sharing" target="_blank" rel="noopener noreferrer">Video <span class="arrow-glyph" aria-hidden="true">↗</span></a><a class="arrow-link" href="https://www.canva.com/d/ntTGd1Gwa2e_Mxq" target="_blank" rel="noopener noreferrer">Slides <span class="arrow-glyph" aria-hidden="true">↗</span></a></div></div></li>
 <li class="pub"><div class="pub-figure"><div class="pub-venue">Project</div><a class="pub-image" href="https://youtube.com/shorts/PLNbBCoAazQ?si=3ihNVduQoRLOKAxV" target="_blank" rel="noopener noreferrer" aria-label="Watch Sheep Invader"><img src="sheep-invader.jpg" alt="Sheep Invader project video" width="480" height="360" loading="lazy"></a></div><div class="pub-body"><h3 class="pub-title"><a href="https://youtube.com/shorts/PLNbBCoAazQ?si=3ihNVduQoRLOKAxV" target="_blank" rel="noopener noreferrer">Sheep Invader</a></h3><p class="pub-authors">Assignment1 - Space Invader · 2024<br>Course name: <span lang="zh-Hant">互動設計與虛擬實境</span> / Interaction design and virtual reality<br>Instructor: Liwei Chan</p><p class="project-description">Can you stop the flock before it reaches the church? Sheep Invader reimagines Space Invaders as a sheep-themed shooting game. Clear all the sheep while avoiding their projectiles; the game ends if you are hit or the flock reaches the church. Two levels vary the number and color of the sheep.</p><div class="pub-links"><a class="arrow-link" href="https://youtube.com/shorts/PLNbBCoAazQ?si=3ihNVduQoRLOKAxV" target="_blank" rel="noopener noreferrer">Video <span class="arrow-glyph" aria-hidden="true">↗</span></a></div></div></li></ul></div></section></main>
 <footer class="contact" id="contact"><div class="container"><div class="contact-grid"><div class="contact-main"><h2>Let's talk.</h2><a class="contact-mail" href="mailto:yuchuancs@gmail.com">yuchuancs@gmail.com</a></div><nav class="contact-meta" aria-label="Contact links"><a href="mailto:yuchuancs@gmail.com">Email <span class="arrow-glyph" aria-hidden="true">↗</span></a><a href="https://github.com/ycchen12" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow-glyph" aria-hidden="true">↗</span></a><a href="https://leetcode.com/u/ychencs/" target="_blank" rel="noopener noreferrer">LeetCode <span class="arrow-glyph" aria-hidden="true">↗</span></a><a href="https://drive.google.com/file/d/1ZBSnqy6CdmvJhJH2soILOCm1kEFNyx52/view?usp=drive_link" target="_blank" rel="noopener noreferrer">CV <span class="arrow-glyph" aria-hidden="true">↗</span></a></nav></div><div class="contact-foot"><div class="footer-left"><span class="footer-name">Yu Chuan Chen</span><span>© <span id="year">2026</span></span></div><div class="footer-right"><span>TAIPEI</span><span id="local-time" class="status-time"></span><span>UTC+8</span></div></div></div></footer></body></html>

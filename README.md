@@ -1,8 +1,10 @@
 # 陳又銓 Yu Chuan Chen — Personal website
 
-Static academic portfolio with a bilingual introduction, a circular portrait, blue accents, and bundled Red Hat Display fonts.
+Static academic portfolio with a bilingual introduction, a circular portrait, blue accents, and system fonts.
 
 The site includes education, the **AudioAvatar** and **Gaze-to-Body** publications, and demos of **Indoor Weather** and **Sheep Invader**. The introduction and footer link to email, GitHub, LeetCode, and a CV hosted on Google Drive.
+
+The navigation highlights the section in view. The site opens in light mode on the first visit and remembers the theme selected in the header when browser storage is available.
 
 ## Deploy
 
@@ -14,13 +16,15 @@ Website: https://ycchen12.github.io/
 
 - `public/index.html`: content
 - `public/style.css`: layout, typography, responsive styles, and reduced-motion support
-- `public/app.js`: Taipei clock and footer year
+- `public/app.js`: theme switcher, active navigation link, Taipei clock and footer year
+- `public/audioavatar.webp` and `public/gaze-to-body.webp`: research figures
+- `public/audioavatar.bib` and `public/gaze-to-body.bib`: downloadable BibTeX citations
 - `public/profile.jpg`: personal photo
+- `public/social-preview.jpg`: 1200 × 630 link preview with the portrait and bilingual name
 - `public/sheep-invader.jpg`: Sheep Invader video thumbnail
 - `public/indoor-weather.png`: Indoor Weather cover from the supplied project presentation
-- `public/fonts/`: bundled Red Hat Display fonts
 
-All assets use relative paths and work at the website root. No build dependencies or Sites hosting credentials are required.
+Page assets use relative paths. The Open Graph tags in `public/index.html` use absolute production URLs for the homepage and preview image. No build dependencies or Sites hosting credentials are required.
 
 ## Preview locally
 
